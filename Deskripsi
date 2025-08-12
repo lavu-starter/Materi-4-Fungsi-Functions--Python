@@ -1,0 +1,15 @@
+Pembelajaran meliputi:
+
+Pengertian fungsi dan manfaatnya dalam menyusun program yang rapi dan efisien.
+
+Cara membuat fungsi menggunakan keyword def.
+
+Penggunaan parameter untuk memasukkan data ke fungsi.
+
+Mengembalikan nilai dari fungsi menggunakan return.
+
+Pemanggilan fungsi dalam program.
+
+Fungsi bawaan Python sebagai contoh penggunaan fungsi yang sudah tersedia.
+
+Tujuan materi ini adalah agar siswa dapat memahami cara membuat dan menggunakan fungsi sehingga kode yang dibuat lebih modular, mudah dipelihara, dan dapat digunakan kembali.
